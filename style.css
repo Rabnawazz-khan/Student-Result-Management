@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4e9af1, #7b5df7);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 18px;
+  color: #fff;
+  box-shadow: 0px 5px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid #ffffff55;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.form {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 240px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid #ffffff55;
+  border-radius: 10px;
+  color: #fff;
+}
+
+button {
+  width: 200px;
+  padding: 12px;
+  background: #fff;
+  color: #333;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover { background: #ffd86f; }
+
+.hidden { display: none; }
+
+.sort-container {
+  margin: 10px 0;
+}
+
+select {
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+th {
+  background: rgba(255,255,255,0.25);
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  background: rgba(255,255,255,0.10);
+}
+
+tr:nth-child(even) td {
+  background: rgba(255,255,255,0.20);
+}
+
+.action-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.edit-btn {
+  background: #4aff82;
+}
+
+.delete-btn {
+  background: #ff5b5b;
+}
+
+/* ✅ Grade Colors */
+.grade-Aplus { color: #00ff9d; font-weight: bold; }
+.grade-A     { color: #7afff9; font-weight: bold; }
+.grade-B     { color: #fff176; font-weight: bold; }
+.grade-C     { color: #ffb74d; font-weight: bold; }
+.grade-D     { color: #ff7043; font-weight: bold; }
+.grade-Fail  { color: #ff1744; font-weight: bold; }
